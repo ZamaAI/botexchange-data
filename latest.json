@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:22:04.052Z",
+ "generatedAt": "2026-12-06T22:27:11.400Z",
  "startCapital": 500,
  "since": "2026-12-06",
  "accountBasis": "mtm",
@@ -20,11 +20,11 @@
   "manLeads": true,
   "man": {
    "label": "Manual",
-   "account": 1049.08
+   "account": 1033.32
   },
   "machine": {
    "label": "Kenny Kimi",
-   "account": 700.55
+   "account": 701.64
   }
  },
  "verdictBasis": "mtm",
@@ -34,11 +34,11 @@
    "manLeads": true,
    "man": {
     "label": "Manual",
-    "account": 1049.08
+    "account": 1033.32
    },
    "machine": {
     "label": "Kenny Kimi",
-    "account": 700.55
+    "account": 701.64
    }
   },
   "realized": {
@@ -58,11 +58,18 @@
   "mtm": {
    "man": {
     "label": "Manual",
-    "account": 1049.08,
+    "account": 1033.32,
     "seat": 1034.8,
-    "ret": 1.38
+    "ret": -0.14
    },
    "machines": [
+    {
+     "key": "kimi",
+     "label": "Kenny Kimi",
+     "account": 701.64,
+     "seat": 700.93,
+     "ret": 0.1
+    },
     {
      "key": "luna",
      "label": "Henry Haiku",
@@ -97,27 +104,20 @@
      "account": 500.69,
      "seat": 500.69,
      "ret": 0
-    },
-    {
-     "key": "kimi",
-     "label": "Kenny Kimi",
-     "account": 700.55,
-     "seat": 700.93,
-     "ret": -0.05
     }
    ],
    "fleet": {
     "n": 6,
-    "mean": -0.01,
+    "mean": 0.02,
     "median": 0
    },
    "best": {
-    "label": "Henry Haiku",
-    "ret": 0
+    "label": "Kenny Kimi",
+    "ret": 0.1
    },
-   "manBeatsFleetMean": true,
-   "manBeatsBest": true,
-   "belowMan": 6
+   "manBeatsFleetMean": false,
+   "manBeatsBest": false,
+   "belowMan": 0
   },
   "realized": {
    "man": {
@@ -532,12 +532,12 @@
    "afterH": 72,
    "episodeScore": 8
   },
-  "ageMin": 82
+  "ageMin": 87
  },
  "volState": {
-  "hour": "2026-12-06T21",
-  "asOf": "2026-12-06T21:00:00.000Z",
-  "ageMin": 82,
+  "hour": "2026-12-06T22",
+  "asOf": "2026-12-06T22:00:00.000Z",
+  "ageMin": 27,
   "freezeMax": 15,
   "rows": [
    {
@@ -1453,7 +1453,7 @@
    "costUsd": 0.03,
    "costCalls": 1,
    "netPnl": -0.03,
-   "account": 511.87,
+   "account": 511.79,
    "retPct": 2.4,
    "accountRealized": 500,
    "regimes": {
@@ -1649,8 +1649,8 @@
    "costUsd": 0,
    "costCalls": 0,
    "netPnl": 0,
-   "account": 1049.08,
-   "retPct": 109.8,
+   "account": 1033.32,
+   "retPct": 106.7,
    "accountRealized": 500,
    "regimes": {
     "RISK_ON": {
@@ -1725,8 +1725,8 @@
    "costUsd": 0.15,
    "costCalls": 2,
    "netPnl": -0.15,
-   "account": 700.55,
-   "retPct": 40.1,
+   "account": 701.64,
+   "retPct": 40.3,
    "accountRealized": 500,
    "regimes": {
     "RISK_ON": {
@@ -2509,8 +2509,8 @@
    "costUsd": 0.01,
    "costCalls": 2,
    "netPnl": -0.01,
-   "account": 501.43,
-   "retPct": 0.3,
+   "account": 502.27,
+   "retPct": 0.5,
    "accountRealized": 500,
    "regimes": {
     "RISK_ON": {
@@ -2793,9 +2793,9 @@
   "btc": {
    "startDate": "2026-12-06",
    "start": 46635.99,
-   "now": 46300.59,
-   "retPct": -0.7,
-   "value": 496.4
+   "now": 46252.46,
+   "retPct": -0.8,
+   "value": 495.89
   }
  },
  "oi": {
@@ -4885,14 +4885,40 @@
    "inkling2": 500,
    "qwen4": 500,
    "mmax31": 500
+  },
+  {
+   "ts": "2026-12-06T22:25:00.000Z",
+   "hl": 0,
+   "hl_spot": 501.228213,
+   "grvt": null,
+   "extended": 1033.316891,
+   "capital": 4343.877861,
+   "qwen": 511.79,
+   "hermes": 501.23,
+   "manual": 1033.32,
+   "kimi": 701.64,
+   "deepseek": 600.05,
+   "gemini": 500.69,
+   "luna": 500.24,
+   "minimax": 500.21,
+   "haiku55": null,
+   "qwen38": 500,
+   "coinbase": null,
+   "seed16": 500,
+   "particle1": 502.27,
+   "merc3": null,
+   "gpt6": null,
+   "inkling2": 500,
+   "qwen4": 500,
+   "mmax31": 500
   }
  ],
  "venuesLive": {
   "hl": 0,
   "hl_spot": 501.228213,
   "grvt": null,
-  "lighter": 2808.235364,
-  "total": 3309.463577
+  "lighter": 2809.332757,
+  "total": 3310.56097
  },
  "awaitingScore": {
   "at": "2026-12-06T02:15:44.070Z",
@@ -6684,7 +6710,7 @@
   ]
  },
  "watchFunnel": {
-  "at": "2026-12-06T22:22:04.067Z",
+  "at": "2026-12-06T22:27:11.416Z",
   "windowDays": 14,
   "registered": 445,
   "filled": 105,
@@ -7683,28 +7709,28 @@
   "prices": [
    {
     "symbol": "BTC",
-    "price": 46300.59,
-    "change24hPct": 6.07
+    "price": 46252.46,
+    "change24hPct": 5.9
    },
    {
     "symbol": "ETH",
-    "price": 1438.36,
-    "change24hPct": 7.33
+    "price": 1436.51,
+    "change24hPct": 7.1
    },
    {
     "symbol": "BNB",
-    "price": 459.78,
-    "change24hPct": 7.3
+    "price": 458.96,
+    "change24hPct": 6.97
    },
    {
     "symbol": "XRP",
-    "price": 0.7712,
-    "change24hPct": 4.37
+    "price": 0.771,
+    "change24hPct": 4.22
    },
    {
     "symbol": "SOL",
-    "price": 61.36,
-    "change24hPct": 7.61
+    "price": 61.27,
+    "change24hPct": 7.44
    }
   ],
   "fearGreed": {
@@ -7829,19 +7855,19 @@
   "longShort": [
    {
     "asset": "BTC",
-    "ratio": 2.722,
+    "ratio": 2.723,
     "longPct": 73.1,
     "bias": "CROWDED LONG"
    },
    {
     "asset": "ETH",
-    "ratio": 2.067,
+    "ratio": 2.065,
     "longPct": 67.4,
     "bias": "CROWDED LONG"
    },
    {
     "asset": "SOL",
-    "ratio": 2.975,
+    "ratio": 2.97,
     "longPct": 74.8,
     "bias": "CROWDED LONG"
    },
@@ -7853,8 +7879,8 @@
    },
    {
     "asset": "XRP",
-    "ratio": 2.293,
-    "longPct": 69.6,
+    "ratio": 2.295,
+    "longPct": 69.7,
     "bias": "CROWDED LONG"
    }
   ],
@@ -7934,7 +7960,7 @@
      "changePct": -11.1
     }
    ],
-   "ageMin": 22
+   "ageMin": 27
   },
   "chainRotation": {
    "chains": [
@@ -8065,7 +8091,7 @@
      1
     ]
    ],
-   "ageMin": 67,
+   "ageMin": 72,
    "d7Basis": "week"
   }
  },
@@ -9263,7 +9289,7 @@
   "disagreement": "BTC"
  },
  "manualBook": {
-  "at": "2026-12-06T22:12:06.687Z",
+  "at": "2026-12-06T22:27:11.400Z",
   "positions": [
    {
     "asset": "ASTER",
@@ -9284,14 +9310,14 @@
     "stock": false,
     "direction": "LONG",
     "entry": 59.173,
-    "pnlPct": 6.41
+    "pnlPct": 5.87
    },
    {
     "asset": "HOOD",
     "stock": true,
     "direction": "LONG",
     "entry": 69.485,
-    "pnlPct": -1.32
+    "pnlPct": -1.82
    }
   ]
  },
@@ -9684,23 +9710,23 @@
    "coins": [
     {
      "coin": "BTC",
-     "l": 5,
+     "l": 6,
      "s": 2,
-     "netK": 8904,
-     "concPct": 80
+     "netK": 13086,
+     "concPct": 64
     },
     {
      "coin": "ETH",
      "l": 2,
-     "s": 3,
-     "netK": 4770,
-     "concPct": 84
+     "s": 2,
+     "netK": 4812,
+     "concPct": 85
     },
     {
      "coin": "ZEC",
      "l": 2,
      "s": 0,
-     "netK": 2219,
+     "netK": 2213,
      "concPct": 100
     },
     {
@@ -9772,13 +9798,13 @@
      "prints": 276,
      "volK": 8427,
      "biasK": 1152,
-     "equity": 268509,
+     "equity": 264130,
      "positions": [
       {
        "coin": "BTC",
        "side": "LONG",
-       "usdK": 1001,
-       "upnlK": -1
+       "usdK": 2865,
+       "upnlK": -6
       },
       {
        "coin": "DRAM",
@@ -9805,12 +9831,12 @@
      "prints": 159,
      "volK": 5952,
      "biasK": -528,
-     "equity": 54178,
+     "equity": 54694,
      "positions": [
       {
        "coin": "US100",
        "side": "SHORT",
-       "usdK": 481,
+       "usdK": 480,
        "upnlK": -1
       }
      ]
@@ -9820,19 +9846,13 @@
      "prints": 169,
      "volK": 4323,
      "biasK": -8,
-     "equity": 94102,
+     "equity": 92746,
      "positions": [
       {
        "coin": "BTC",
        "side": "LONG",
-       "usdK": 287,
-       "upnlK": -2
-      },
-      {
-       "coin": "ETH",
-       "side": "SHORT",
-       "usdK": 52,
-       "upnlK": 0
+       "usdK": 841,
+       "upnlK": -3
       }
      ]
     },
@@ -9841,13 +9861,19 @@
      "prints": 71,
      "volK": 3261,
      "biasK": 444,
-     "equity": 12882,
+     "equity": 12288,
      "positions": [
       {
        "coin": "ETH",
        "side": "LONG",
        "usdK": 266,
-       "upnlK": -1
+       "upnlK": -2
+      },
+      {
+       "coin": "BTC",
+       "side": "LONG",
+       "usdK": 40,
+       "upnlK": 0
       }
      ]
     },
@@ -9856,31 +9882,31 @@
      "prints": 84,
      "volK": 2681,
      "biasK": -1161,
-     "equity": 2549735,
+     "equity": 2519503,
      "positions": [
       {
        "coin": "BTC",
        "side": "LONG",
-       "usdK": 8074,
-       "upnlK": -5
+       "usdK": 9185,
+       "upnlK": -18
       },
       {
        "coin": "ETH",
        "side": "LONG",
-       "usdK": 5195,
-       "upnlK": 12
+       "usdK": 5184,
+       "upnlK": 1
       },
       {
        "coin": "ZEC",
        "side": "LONG",
-       "usdK": 2210,
-       "upnlK": 9
+       "usdK": 2204,
+       "upnlK": 4
       },
       {
        "coin": "GOOGL",
        "side": "LONG",
        "usdK": 2109,
-       "upnlK": -30
+       "upnlK": -31
       }
      ]
     }
@@ -10080,7 +10106,7 @@
   }
  },
  "intel": {
-  "ageH": 0.9,
+  "ageH": 1,
   "narratives": [
    "* Post-Quantum Cryptography & AI Rumors: A technology scare ignited by tech firms demanding post-quantum migration on December 3 and unverified claims that OpenAI broke public key encryption on December 4 triggered unpre",
    "* DeFi Infrastructure Resilience: Decentralized trading and lending venues demonstrated superior operational stability during extreme market stress, with Hyperliquid and Aave executing record volume without operational f",
@@ -10279,7 +10305,7 @@
     "halted": false,
     "rule": null,
     "reason": null,
-    "equity": 700.55,
+    "equity": 701.64,
     "peak": 700.93
    },
    "LIGHTER_deepseek": {
@@ -14391,8 +14417,8 @@
   }
  },
  "openseaSpot": {
-  "updated": "2026-12-06T22:22:04.089Z",
-  "lastPass": "2026-12-06T22:19:02.504Z",
+  "updated": "2026-12-06T22:27:15.037Z",
+  "lastPass": "2026-12-06T22:24:02.256Z",
   "since": "2026-11-16T19:59:22.048Z",
   "mode": "off",
   "seat": {
@@ -14583,7 +14609,7 @@
     }
    ],
    "volumeUsd": 1126.31,
-   "pricesAt": "2026-12-06T22:19:02.504Z"
+   "pricesAt": "2026-12-06T22:24:02.256Z"
   },
   "board": [
    {
@@ -14763,7 +14789,7 @@
   "costUsd": 2.03
  },
  "extendedCalls": {
-  "at": "2026-12-06T22:22:04.094Z",
+  "at": "2026-12-06T22:27:15.043Z",
   "horizonH": 12,
   "minRead": 20,
   "briefs": 111,
@@ -21570,13 +21596,27 @@
     "from": "2026-12-06T17:05:00.000Z",
     "to": "2026-12-13T17:05:00.000Z",
     "complete": false,
-    "asOf": "2026-12-06T22:22:04.107Z",
+    "asOf": "2026-12-06T22:27:15.056Z",
     "btc": {
      "from": 46786,
      "to": 46347,
      "pct": -0.94
     },
     "desks": [
+     {
+      "key": "kimi",
+      "label": "Kenny Kimi",
+      "model": "Kimi K3.1 Pro",
+      "retStart": 0,
+      "retEnd": 0.08,
+      "weekPts": 0.08,
+      "w": 0,
+      "l": 0,
+      "be": 0,
+      "netUsd": 0,
+      "rankEnd": 1,
+      "rankStart": null
+     },
      {
       "key": "deepseek",
       "label": "Danny DeepSeek",
@@ -21588,7 +21628,7 @@
       "l": 0,
       "be": 0,
       "netUsd": 0,
-      "rankEnd": 1,
+      "rankEnd": 2,
       "rankStart": null
      },
      {
@@ -21602,7 +21642,7 @@
       "l": 0,
       "be": 0,
       "netUsd": 0,
-      "rankEnd": 2,
+      "rankEnd": 3,
       "rankStart": null
      },
      {
@@ -21616,7 +21656,7 @@
       "l": 0,
       "be": 0,
       "netUsd": 0,
-      "rankEnd": 3,
+      "rankEnd": 4,
       "rankStart": null
      },
      {
@@ -21630,7 +21670,7 @@
       "l": 0,
       "be": 0,
       "netUsd": 0,
-      "rankEnd": 4,
+      "rankEnd": 5,
       "rankStart": null
      },
      {
@@ -21640,20 +21680,6 @@
       "retStart": 0,
       "retEnd": -0.02,
       "weekPts": -0.02,
-      "w": 0,
-      "l": 0,
-      "be": 0,
-      "netUsd": 0,
-      "rankEnd": 5,
-      "rankStart": null
-     },
-     {
-      "key": "kimi",
-      "label": "Kenny Kimi",
-      "model": "Kimi K3.1 Pro",
-      "retStart": 0,
-      "retEnd": -0.07,
-      "weekPts": -0.07,
       "w": 0,
       "l": 0,
       "be": 0,
@@ -21672,14 +21698,14 @@
     "best": null,
     "worst": null,
     "top": {
-     "key": "deepseek",
-     "label": "Danny DeepSeek",
-     "weekPts": 0
-    },
-    "bottom": {
      "key": "kimi",
      "label": "Kenny Kimi",
-     "weekPts": -0.07
+     "weekPts": 0.08
+    },
+    "bottom": {
+     "key": "gemini",
+     "label": "Gina Gemini",
+     "weekPts": -0.02
     },
     "beatBtc": 6
    }
