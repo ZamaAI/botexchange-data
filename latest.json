@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:42:20.785Z",
+ "generatedAt": "2026-12-09T16:47:04.748Z",
  "startCapital": 500,
  "since": "2026-12-06",
  "accountBasis": "mtm",
@@ -517,12 +517,12 @@
    "afterH": 72,
    "episodeScore": 8
   },
-  "ageMin": 42
+  "ageMin": 47
  },
  "volState": {
   "hour": "2026-12-09T16",
   "asOf": "2026-12-09T16:00:00.000Z",
-  "ageMin": 42,
+  "ageMin": 47,
   "freezeMax": 15,
   "rows": [
    {
@@ -1418,7 +1418,7 @@
  },
  "seasonTransfers": {
   "since": "2026-12-06T17:33:41.920Z",
-  "sweptAt": null,
+  "sweptAt": "2026-12-09T16:44:46.928Z",
   "bySeat": {},
   "rows": []
  },
@@ -1438,8 +1438,8 @@
    "costUsd": 0.69,
    "costCalls": 12,
    "netPnl": -61.07,
-   "account": 424.32,
-   "retPct": -15.1,
+   "account": 424.11,
+   "retPct": -15.2,
    "accountRealized": 439.62,
    "regimes": {
     "RISK_ON": {
@@ -2354,8 +2354,8 @@
    "costUsd": 0.16,
    "costCalls": 27,
    "netPnl": -17.6,
-   "account": 486.33,
-   "retPct": -2.7,
+   "account": 485.84,
+   "retPct": -2.8,
    "accountRealized": 482.56,
    "regimes": {
     "RISK_ON": {
@@ -2777,7 +2777,7 @@
    "costUsd": 0.15,
    "costCalls": 25,
    "netPnl": -31.12,
-   "account": 462.16,
+   "account": 461.93,
    "retPct": -7.6,
    "accountRealized": 469.03,
    "regimes": {
@@ -2870,9 +2870,9 @@
   "btc": {
    "startDate": "2026-12-06",
    "start": 46635.99,
-   "now": 50746.75,
-   "retPct": 8.8,
-   "value": 544.07
+   "now": 50766.9,
+   "retPct": 8.9,
+   "value": 544.29
   }
  },
  "oi": {
@@ -5195,32 +5195,6 @@
   }
  ],
  "equityLive": [
-  {
-   "ts": "2026-12-08T16:45:00.000Z",
-   "hl": 0,
-   "hl_spot": 504.775006,
-   "grvt": null,
-   "extended": 823.966452,
-   "capital": 4143.499441,
-   "qwen": 478.08,
-   "hermes": 504.78,
-   "manual": 823.97,
-   "kimi": 716.58,
-   "deepseek": 584.78,
-   "gemini": 508.53,
-   "luna": 508.63,
-   "minimax": 489.73,
-   "haiku55": null,
-   "qwen38": 516.93,
-   "coinbase": null,
-   "seed16": 507.07,
-   "particle1": 532.52,
-   "merc3": null,
-   "gpt6": null,
-   "inkling2": 513.04,
-   "qwen4": 500,
-   "mmax31": 495.35
-  },
   {
    "ts": "2026-12-08T16:50:00.000Z",
    "hl": 0,
@@ -12682,6 +12656,32 @@
    "inkling2": 484.24,
    "qwen4": 491.06,
    "mmax31": 462.16
+  },
+  {
+   "ts": "2026-12-09T16:45:00.000Z",
+   "hl": 0,
+   "hl_spot": 483.216831,
+   "grvt": null,
+   "extended": 1076.947696,
+   "capital": 4185.2416840000005,
+   "qwen": 424.11,
+   "hermes": 483.22,
+   "manual": 1076.95,
+   "kimi": 608.81,
+   "deepseek": 555.7,
+   "gemini": 496.15,
+   "luna": 476.75,
+   "minimax": 481.16,
+   "haiku55": null,
+   "qwen38": 485.84,
+   "coinbase": null,
+   "seed16": 494.19,
+   "particle1": 480.98,
+   "merc3": null,
+   "gpt6": null,
+   "inkling2": 484.24,
+   "qwen4": 491.06,
+   "mmax31": 461.93
   }
  ],
  "venuesLive": {
@@ -14592,7 +14592,7 @@
   ]
  },
  "watchFunnel": {
-  "at": "2026-12-09T16:42:21.708Z",
+  "at": "2026-12-09T16:47:04.775Z",
   "windowDays": 14,
   "registered": 460,
   "filled": 113,
@@ -14885,7 +14885,7 @@
   "postedAt": "2026-12-09T16:09:05.034Z"
  },
  "learning": {
-  "at": "2026-12-09T16:42:21.710Z",
+  "at": "2026-12-09T16:47:04.776Z",
   "since": "2026-12-06T17:05:00.000Z",
   "filter": "Competition window, bot desks only (the human is excluded), closed trades scored WIN / LOSS / BREAKEVEN. Win rate = W ÷ (W+L) with breakevens shown apart. The stop used for the stop-distance and R:R bands is the ORIGINAL resting stop, reconstructed from the trail log — trailed stops would otherwise sort winners into the tight bands by winning. R = (exit − entry) ÷ original risk.",
   "live": {
@@ -15420,7 +15420,13 @@
    "stop": 1608.77,
    "target": 1458.2,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:42:45.329Z"
+   }
   },
   {
    "asset": "PAXG",
@@ -15432,7 +15438,13 @@
    "stop": 3856.74,
    "target": 3573.16,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "through",
+    "lastClose": 3776.23,
+    "asOf": "2026-12-09T16:42:28.027Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15444,7 +15456,13 @@
    "stop": 59.4738,
    "target": 69.597,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:43:58.585Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15456,7 +15474,13 @@
    "stop": 50965.5,
    "target": 45302.6,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:43:56.381Z"
+   }
   },
   {
    "asset": "COIN",
@@ -15468,7 +15492,13 @@
    "stop": 115,
    "target": 100,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "through",
+    "lastClose": 108.72,
+    "asOf": "2026-12-09T16:43:52.877Z"
+   }
   },
   {
    "asset": "NEAR",
@@ -15480,7 +15510,13 @@
    "stop": 3.1,
    "target": 2.75,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 2.91,
+    "asOf": "2026-12-09T16:43:52.870Z"
+   }
   },
   {
    "asset": "ENA",
@@ -15492,7 +15528,13 @@
    "stop": 0.115,
    "target": 0.09,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1048,
+    "asOf": "2026-12-09T16:43:51.661Z"
+   }
   },
   {
    "asset": "NEAR",
@@ -15504,7 +15546,13 @@
    "stop": 3.10386,
    "target": 2.75392,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 2.91,
+    "asOf": "2026-12-09T16:43:49.906Z"
+   }
   },
   {
    "asset": "ETH",
@@ -15516,7 +15564,13 @@
    "stop": 1444.73,
    "target": 1290.44,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:43:48.149Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15528,7 +15582,13 @@
    "stop": 60.3352,
    "target": 52.252,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:43:19.058Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15540,7 +15600,13 @@
    "stop": 62,
    "target": 46,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:42:19.955Z"
+   }
   },
   {
    "asset": "ETH",
@@ -15552,7 +15618,13 @@
    "stop": 1485,
    "target": 1200,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:42:33.348Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15564,7 +15636,13 @@
    "stop": 49000,
    "target": 38000,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:42:31.558Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15576,7 +15654,13 @@
    "stop": 0.799603,
    "target": 0.729394,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:46.892Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15588,7 +15672,13 @@
    "stop": 48037.6,
    "target": 40878.2,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:43:45.138Z"
+   }
   },
   {
    "asset": "ENA",
@@ -15600,7 +15690,13 @@
    "stop": 0.118545,
    "target": 0.0942715,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1048,
+    "asOf": "2026-12-09T16:43:42.972Z"
+   }
   },
   {
    "asset": "BNB",
@@ -15612,7 +15708,13 @@
    "stop": 481.094,
    "target": 438.852,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 464.69,
+    "asOf": "2026-12-09T16:42:43.207Z"
+   }
   },
   {
    "asset": "BNB",
@@ -15624,7 +15726,13 @@
    "stop": 464.477,
    "target": 428.048,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 464.69,
+    "asOf": "2026-12-09T16:43:40.306Z"
+   }
   },
   {
    "asset": "ENA",
@@ -15636,7 +15744,13 @@
    "stop": 0.11911,
    "target": 0.0942715,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1048,
+    "asOf": "2026-12-09T16:43:38.543Z"
+   }
   },
   {
    "asset": "XLM",
@@ -15648,7 +15762,13 @@
    "stop": 0.124488,
    "target": 0.106533,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 0.1253,
+    "asOf": "2026-12-09T16:43:36.400Z"
+   }
   },
   {
    "asset": "ADA",
@@ -15660,7 +15780,13 @@
    "stop": 0.135813,
    "target": 0.117925,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "through",
+    "lastClose": 0.1321,
+    "asOf": "2026-12-09T16:43:33.224Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15672,7 +15798,13 @@
    "stop": 63.345,
    "target": 56.2725,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:43:31.096Z"
+   }
   },
   {
    "asset": "HYPE",
@@ -15684,7 +15816,13 @@
    "stop": 65.6397,
    "target": 55.4925,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 64.01,
+    "asOf": "2026-12-09T16:43:29.889Z"
+   }
   },
   {
    "asset": "ARB",
@@ -15696,7 +15834,13 @@
    "stop": 0.1239,
    "target": 0.09204,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1026,
+    "asOf": "2026-12-09T16:43:26.547Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15708,7 +15852,13 @@
    "stop": 0.843047,
    "target": 0.809659,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:04.211Z"
+   }
   },
   {
    "asset": "BNB",
@@ -15720,7 +15870,13 @@
    "stop": 443.941,
    "target": 408.95,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 464.69,
+    "asOf": "2026-12-09T16:43:24.977Z"
+   }
   },
   {
    "asset": "ETH",
@@ -15732,7 +15888,13 @@
    "stop": 1442,
    "target": 1288,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:43:23.408Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15744,7 +15906,13 @@
    "stop": 0.840686,
    "target": 0.738661,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:15.909Z"
+   }
   },
   {
    "asset": "BNB",
@@ -15756,7 +15924,13 @@
    "stop": 473.28,
    "target": 438.48,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 464.69,
+    "asOf": "2026-12-09T16:43:11.251Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15768,7 +15942,13 @@
    "stop": 0.828443,
    "target": 0.763147,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:20.820Z"
+   }
   },
   {
    "asset": "XLM",
@@ -15780,7 +15960,13 @@
    "stop": 0.128194,
    "target": 0.114302,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1253,
+    "asOf": "2026-12-09T16:43:17.472Z"
+   }
   },
   {
    "asset": "XLM",
@@ -15792,7 +15978,13 @@
    "stop": 0.128194,
    "target": 0.118722,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.1253,
+    "asOf": "2026-12-09T16:43:12.424Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15804,7 +15996,13 @@
    "stop": 0.847221,
    "target": 0.792965,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:08.692Z"
+   }
   },
   {
    "asset": "BNB",
@@ -15816,7 +16014,13 @@
    "stop": 475.02,
    "target": 397.8,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 464.69,
+    "asOf": "2026-12-09T16:42:53.021Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15828,7 +16032,13 @@
    "stop": 48821.5,
    "target": 45695,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:43:06.108Z"
+   }
   },
   {
    "asset": "XRP",
@@ -15840,7 +16050,13 @@
    "stop": 0.65637,
    "target": 0.80379,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.8254,
+    "asOf": "2026-12-09T16:43:02.105Z"
+   }
   },
   {
    "asset": "ETH",
@@ -15852,7 +16068,13 @@
    "stop": 1601.65,
    "target": 1438.38,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:43:00.523Z"
+   }
   },
   {
    "asset": "AAOI",
@@ -15864,7 +16086,13 @@
    "stop": 46.5,
    "target": 32.93,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 36.314,
+    "asOf": "2026-12-09T16:42:57.785Z"
+   }
   },
   {
    "asset": "SNDK",
@@ -15876,7 +16104,13 @@
    "stop": 107,
    "target": 85.26,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 93.286,
+    "asOf": "2026-12-09T16:42:56.846Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15888,7 +16122,13 @@
    "stop": 65.178,
    "target": 59.427,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:42:56.837Z"
+   }
   },
   {
    "asset": "HYPE",
@@ -15900,7 +16140,13 @@
    "stop": 67.524,
    "target": 58.918,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 64.01,
+    "asOf": "2026-12-09T16:42:47.512Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15912,7 +16158,13 @@
    "stop": 47313,
    "target": 43389.5,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:42:49.272Z"
+   }
   },
   {
    "asset": "SOL",
@@ -15924,7 +16176,13 @@
    "stop": 53.04,
    "target": 42.12,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 62.82,
+    "asOf": "2026-12-09T16:42:24.861Z"
+   }
   },
   {
    "asset": "BTC",
@@ -15936,7 +16194,13 @@
    "stop": 44310,
    "target": 35490,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 50577.87,
+    "asOf": "2026-12-09T16:42:29.775Z"
+   }
   },
   {
    "asset": "CBRS",
@@ -15948,7 +16212,13 @@
    "stop": 131.3,
    "target": 99.56,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 101.84,
+    "asOf": "2026-12-09T16:42:22.696Z"
+   }
   },
   {
    "asset": "CRWV",
@@ -15960,7 +16230,13 @@
    "stop": 60.77,
    "target": 43.16,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 47.06,
+    "asOf": "2026-12-09T16:42:50.522Z"
+   }
   },
   {
    "asset": "HYPE",
@@ -15972,7 +16248,13 @@
    "stop": 66.2426,
    "target": 55.1493,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 64.01,
+    "asOf": "2026-12-09T16:42:50.518Z"
+   }
   },
   {
    "asset": "ALGO",
@@ -15984,7 +16266,13 @@
    "stop": 0.102,
    "target": 0.115,
    "levelsApprox": false,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 0.098,
+    "asOf": "2026-12-09T16:42:40.055Z"
+   }
   },
   {
    "asset": "HYPE",
@@ -15996,7 +16284,13 @@
    "stop": 68.0818,
    "target": 55.0518,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 64.01,
+    "asOf": "2026-12-09T16:42:38.279Z"
+   }
   },
   {
    "asset": "ETH",
@@ -16008,7 +16302,13 @@
    "stop": 1298.93,
    "target": 1081.41,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 1527.06,
+    "asOf": "2026-12-09T16:42:35.146Z"
+   }
   }
  ],
  "recentCloses": [
@@ -16185,35 +16485,35 @@
   "prices": [
    {
     "symbol": "BTC",
-    "price": 50746.75,
-    "change24hPct": 9.29
+    "price": 50766.9,
+    "change24hPct": 9.41
    },
    {
     "symbol": "ETH",
-    "price": 1513.31,
-    "change24hPct": 7.1
+    "price": 1513.79,
+    "change24hPct": 7.22
    },
    {
     "symbol": "BNB",
-    "price": 463.49,
-    "change24hPct": 5.34
+    "price": 463.71,
+    "change24hPct": 5.46
    },
    {
     "symbol": "XRP",
-    "price": 0.8161,
-    "change24hPct": 3.68
+    "price": 0.8163,
+    "change24hPct": 3.99
    },
    {
     "symbol": "SOL",
-    "price": 62.25,
-    "change24hPct": 5.28
+    "price": 62.33,
+    "change24hPct": 5.59
    }
   ],
   "fearGreed": {
    "value": 5,
    "classification": "Extreme Fear"
   },
-  "regime": null,
+  "regime": "RISK_OFF",
   "stockFearGreed": {
    "value": 32,
    "classification": "Fear",
@@ -16248,6 +16548,13 @@
     "price": 4.971,
     "changeBp": -3.3
    }
+  },
+  "netLiquidity": {
+   "usdB": 5774.2,
+   "deltaB": -16.5,
+   "weeks": 4,
+   "trend": "FLAT",
+   "date": "2026-12-02"
   },
   "riskIndex": {
    "score": 63,
@@ -16419,7 +16726,7 @@
      "changePct": -12.5
     }
    ],
-   "ageMin": 42
+   "ageMin": 47
   },
   "chainRotation": {
    "chains": [
@@ -16435,9 +16742,9 @@
      "name": "Solana",
      "token": "SOL",
      "cls": "crypto",
-     "vol24h": 1211550350,
-     "d1": -15.7,
-     "d7": 48.1
+     "vol24h": 1036976771,
+     "d1": -27.8,
+     "d7": 54.6
     },
     {
      "name": "Base",
@@ -16547,18 +16854,36 @@
    "boosts": [
     [
      "solana",
-     16
+     17
+    ],
+    [
+     "bsc",
+     1
     ],
     [
      "robinhood",
      1
     ]
    ],
-   "ageMin": 401,
+   "ageMin": 4,
    "d7Basis": "week"
   }
  },
  "calendar": [
+  {
+   "date": "2026-12-03",
+   "event": "US Jobless Claims (weekly)",
+   "type": "CLAIMS",
+   "impact": "MED",
+   "actual": "Initial claims 181k (wk of 28 Nov; prior 191k)"
+  },
+  {
+   "date": "2026-12-04",
+   "event": "Non-Farm Payrolls",
+   "type": "NFP",
+   "impact": "HIGH",
+   "actual": "Payrolls −6k (Nov; prior +144k)"
+  },
   {
    "date": "2026-12-09",
    "event": "FOMC Rate Decision",
@@ -16591,9 +16916,15 @@
   },
   {
    "date": "2026-12-10",
-   "event": "US CPI Release (Nov)",
+   "event": "US CPI Release",
    "type": "CPI",
    "impact": "HIGH"
+  },
+  {
+   "date": "2026-12-10",
+   "event": "US Jobless Claims (weekly)",
+   "type": "CLAIMS",
+   "impact": "MED"
   },
   {
    "date": "2026-12-10",
@@ -16657,6 +16988,12 @@
   },
   {
    "date": "2026-12-15",
+   "event": "US PPI Release",
+   "type": "PPI",
+   "impact": "HIGH"
+  },
+  {
+   "date": "2026-12-15",
    "event": "STRK token unlock — 226.4M cliff = 3.07% of float (Early Contributors + Investors)",
    "type": "UNLOCK",
    "impact": "MED"
@@ -16699,6 +17036,12 @@
   },
   {
    "date": "2026-12-16",
+   "event": "US Retail Sales",
+   "type": "RETAIL",
+   "impact": "MED"
+  },
+  {
+   "date": "2026-12-16",
    "event": "ARB token unlock — 93.2M cliff = 1.59% of float; 14d total 1.70% (Team, Contributors & Advisors + Investors)",
    "type": "UNLOCK",
    "impact": "MED"
@@ -16711,8 +17054,44 @@
   },
   {
    "date": "2026-12-17",
+   "event": "US Jobless Claims (weekly)",
+   "type": "CLAIMS",
+   "impact": "MED"
+  },
+  {
+   "date": "2026-12-17",
    "event": "MU earnings (AMC)",
    "type": "EARNINGS",
+   "impact": "MED"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "UMich Consumer Sentiment",
+   "type": "SENTIMENT",
+   "impact": "MED"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "US GDP Release",
+   "type": "GDP",
+   "impact": "HIGH"
+  },
+  {
+   "date": "2026-12-23",
+   "event": "PCE Inflation (Fed’s gauge)",
+   "type": "PCE",
+   "impact": "HIGH"
+  },
+  {
+   "date": "2026-12-24",
+   "event": "US Jobless Claims (weekly)",
+   "type": "CLAIMS",
+   "impact": "MED"
+  },
+  {
+   "date": "2026-12-31",
+   "event": "US Jobless Claims (weekly)",
+   "type": "CLAIMS",
    "impact": "MED"
   }
  ],
@@ -18500,7 +18879,7 @@
   }
  },
  "intel": {
-  "ageH": 1.2,
+  "ageH": 1.3,
   "narratives": [
    "* Quantum & Cryptographic Vulnerabilities: Panic is mounting across crypto infrastructure following unreleased cryptanalytic advances by Anthropic and OpenAI. Ethereum researchers warned users to withdraw from Tornado Ca",
    "* Solana Infrastructure Migration: Solana ecosystem projects are actively migrating traffic off Cloudflare to providers like AWS CloudFront, Fastly, and Akamai following undisclosed security briefings and host compromise",
@@ -23698,8 +24077,8 @@
   }
  },
  "openseaSpot": {
-  "updated": "2026-12-09T16:42:25.477Z",
-  "lastPass": "2026-12-09T16:39:02.964Z",
+  "updated": "2026-12-09T16:47:04.836Z",
+  "lastPass": "2026-12-09T16:44:02.501Z",
   "since": "2026-11-16T19:59:22.048Z",
   "mode": "off",
   "seat": {
@@ -23890,7 +24269,7 @@
     }
    ],
    "volumeUsd": 1126.31,
-   "pricesAt": "2026-12-09T16:39:02.964Z"
+   "pricesAt": "2026-12-09T16:44:02.501Z"
   },
   "board": [
    {
@@ -24070,7 +24449,7 @@
   "costUsd": 2.03
  },
  "extendedCalls": {
-  "at": "2026-12-09T16:42:25.491Z",
+  "at": "2026-12-09T16:47:04.846Z",
   "horizonH": 12,
   "minRead": 20,
   "briefs": 117,
@@ -31129,7 +31508,7 @@
  "trend": {
   "v": 1,
   "asOf": "2026-12-09T16:42:00.012Z",
-  "ageMin": 0,
+  "ageMin": 5,
   "missing": null,
   "rows": [
    {
@@ -31346,7 +31725,7 @@
     "from": "2026-12-06T17:05:00.000Z",
     "to": "2026-12-13T17:05:00.000Z",
     "complete": false,
-    "asOf": "2026-12-09T16:42:25.516Z",
+    "asOf": "2026-12-09T16:47:04.862Z",
     "btc": {
      "from": 46786,
      "to": 50582,
