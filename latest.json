@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:32:03.386Z",
+ "generatedAt": "2026-12-31T06:37:04.425Z",
  "startCapital": 500,
  "since": "2026-12-06",
  "accountBasis": "mtm",
@@ -525,12 +525,12 @@
    "afterH": 72,
    "episodeScore": 8
   },
-  "ageMin": 92
+  "ageMin": 97
  },
  "volState": {
   "hour": "2026-12-31T06",
   "asOf": "2026-12-31T06:00:00.000Z",
-  "ageMin": 32,
+  "ageMin": 37,
   "freezeMax": 15,
   "rows": [
    {
@@ -1350,8 +1350,8 @@
    "costUsd": 5.3,
    "costCalls": 96,
    "netPnl": -125.47,
-   "account": 406.32,
-   "retPct": -18.7,
+   "account": 405.99,
+   "retPct": -18.8,
    "accountRealized": 379.83,
    "regimes": {
     "RISK_ON": {
@@ -2334,8 +2334,8 @@
    "costUsd": 1.6,
    "costCalls": 257,
    "netPnl": 8.92,
-   "account": 506.59,
-   "retPct": 1.3,
+   "account": 505.08,
+   "retPct": 1,
    "accountRealized": 510.52,
    "regimes": {
     "RISK_ON": {
@@ -2786,8 +2786,8 @@
    "costUsd": 1.31,
    "costCalls": 222,
    "netPnl": -11.5,
-   "account": 521.22,
-   "retPct": 4.2,
+   "account": 523.47,
+   "retPct": 4.7,
    "accountRealized": 489.81,
    "regimes": {
     "RISK_ON": {
@@ -2889,9 +2889,9 @@
   "btc": {
    "startDate": "2026-12-06",
    "start": 46635.99,
-   "now": 51229.87,
+   "now": 51274.36,
    "retPct": 9.9,
-   "value": 549.25
+   "value": 549.73
   }
  },
  "oi": {
@@ -12339,32 +12339,6 @@
  ],
  "equityLive": [
   {
-   "ts": "2026-12-30T06:35:00.000Z",
-   "hl": 0,
-   "hl_spot": 617.833846,
-   "grvt": null,
-   "extended": 1170.015777,
-   "capital": 4564.601515,
-   "qwen": 439.86,
-   "hermes": 617.83,
-   "manual": 1170.02,
-   "kimi": 641.75,
-   "deepseek": 624.48,
-   "gemini": 464.81,
-   "luna": 543.2,
-   "minimax": 496,
-   "haiku55": null,
-   "qwen38": 561.64,
-   "coinbase": null,
-   "seed16": 539.4,
-   "particle1": 498.92,
-   "merc3": null,
-   "gpt6": null,
-   "inkling2": 492.28,
-   "qwen4": 467.03,
-   "mmax31": 460.07
-  },
-  {
    "ts": "2026-12-30T06:40:00.000Z",
    "hl": 0,
    "hl_spot": 619.089166,
@@ -19825,6 +19799,32 @@
    "inkling2": 481.99,
    "qwen4": 458.55,
    "mmax31": 521.22
+  },
+  {
+   "ts": "2026-12-31T06:35:00.000Z",
+   "hl": 0,
+   "hl_spot": 607.733025,
+   "grvt": null,
+   "extended": 1226.507197,
+   "capital": 4642.948059,
+   "qwen": 405.99,
+   "hermes": 607.73,
+   "manual": 1226.51,
+   "kimi": 646.43,
+   "deepseek": 628.06,
+   "gemini": 480.96,
+   "luna": 539.74,
+   "minimax": 507.02,
+   "haiku55": null,
+   "qwen38": 505.08,
+   "coinbase": null,
+   "seed16": 539.4,
+   "particle1": 463.07,
+   "merc3": null,
+   "gpt6": null,
+   "inkling2": 481.99,
+   "qwen4": 458.55,
+   "mmax31": 523.47
   }
  ],
  "venuesLive": {
@@ -21389,7 +21389,7 @@
   ]
  },
  "watchFunnel": {
-  "at": "2026-12-31T06:32:03.431Z",
+  "at": "2026-12-31T06:37:04.579Z",
   "windowDays": 14,
   "registered": 534,
   "filled": 192,
@@ -21690,7 +21690,7 @@
   "postedAt": "2026-12-31T04:05:34.091Z"
  },
  "learning": {
-  "at": "2026-12-31T06:32:03.432Z",
+  "at": "2026-12-31T06:37:04.583Z",
   "since": "2026-12-06T17:05:00.000Z",
   "filter": "Competition window, bot desks only (the human is excluded), closed trades scored WIN / LOSS / BREAKEVEN. Win rate = W ÷ (W+L) with breakevens shown apart. The stop used for the stop-distance and R:R bands is the ORIGINAL resting stop, reconstructed from the trail log — trailed stops would otherwise sort winners into the tight bands by winning. R = (exit − entry) ÷ original risk.",
   "live": {
@@ -22220,7 +22220,13 @@
    "stop": 149.31,
    "target": 184.86,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "breakout",
+    "status": "not",
+    "lastClose": 155.9,
+    "asOf": "2026-12-31T06:34:57.847Z"
+   }
   },
   {
    "asset": "ENA",
@@ -22244,7 +22250,13 @@
    "stop": 40.47,
    "target": 32.49,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "1h",
+    "mode": "retest",
+    "status": "not",
+    "lastClose": 36.478,
+    "asOf": "2026-12-31T06:34:54.231Z"
+   }
   },
   {
    "asset": "SOL",
@@ -22261,7 +22273,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 61.33,
-    "asOf": "2026-12-31T06:19:02.203Z"
+    "asOf": "2026-12-31T06:34:02.174Z"
    }
   },
   {
@@ -22274,7 +22286,13 @@
    "stop": 48896.3,
    "target": 53660.5,
    "levelsApprox": true,
-   "confirm": null
+   "confirm": {
+    "tf": "4h",
+    "mode": "retest",
+    "status": "through",
+    "lastClose": 51128.1,
+    "asOf": "2026-12-31T06:34:53.146Z"
+   }
   },
   {
    "asset": "ETH",
@@ -22291,7 +22309,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 1654.5,
-    "asOf": "2026-12-31T06:19:54.207Z"
+    "asOf": "2026-12-31T06:34:51.091Z"
    }
   },
   {
@@ -22309,7 +22327,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 1001.5,
-    "asOf": "2026-12-31T06:19:51.863Z"
+    "asOf": "2026-12-31T06:34:48.529Z"
    }
   },
   {
@@ -22351,7 +22369,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 478.5,
-    "asOf": "2026-12-31T06:19:04.366Z"
+    "asOf": "2026-12-31T06:34:04.706Z"
    }
   },
   {
@@ -22381,7 +22399,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 0.08184,
-    "asOf": "2026-12-31T06:19:48.060Z"
+    "asOf": "2026-12-31T06:34:44.337Z"
    }
   },
   {
@@ -22399,7 +22417,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 1645.05,
-    "asOf": "2026-12-31T06:19:45.133Z"
+    "asOf": "2026-12-31T06:34:41.772Z"
    }
   },
   {
@@ -22417,7 +22435,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 6.7237,
-    "asOf": "2026-12-31T06:19:44.053Z"
+    "asOf": "2026-12-31T06:34:40.697Z"
    }
   },
   {
@@ -22447,7 +22465,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 155.9,
-    "asOf": "2026-12-31T06:19:42.522Z"
+    "asOf": "2026-12-31T06:34:38.915Z"
    }
   },
   {
@@ -22465,7 +22483,7 @@
     "mode": "retest",
     "status": "through",
     "lastClose": 0.08184,
-    "asOf": "2026-12-31T06:19:28.787Z"
+    "asOf": "2026-12-31T06:34:28.490Z"
    }
   },
   {
@@ -22483,7 +22501,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 0.7698,
-    "asOf": "2026-12-31T06:19:36.664Z"
+    "asOf": "2026-12-31T06:34:35.480Z"
    }
   },
   {
@@ -22501,7 +22519,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 2.654,
-    "asOf": "2026-12-31T06:19:34.911Z"
+    "asOf": "2026-12-31T06:34:33.966Z"
    }
   },
   {
@@ -22519,7 +22537,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 0.7698,
-    "asOf": "2026-12-31T06:19:33.597Z"
+    "asOf": "2026-12-31T06:34:32.804Z"
    }
   },
   {
@@ -22537,7 +22555,7 @@
     "mode": "breakout",
     "status": "not",
     "lastClose": 0.7698,
-    "asOf": "2026-12-31T06:19:27.713Z"
+    "asOf": "2026-12-31T06:34:27.147Z"
    }
   },
   {
@@ -22555,7 +22573,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 2.622,
-    "asOf": "2026-12-31T06:19:31.337Z"
+    "asOf": "2026-12-31T06:34:31.045Z"
    }
   },
   {
@@ -22573,7 +22591,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 1047.6,
-    "asOf": "2026-12-31T06:19:24.850Z"
+    "asOf": "2026-12-31T06:34:25.283Z"
    }
   },
   {
@@ -22591,7 +22609,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 70.09,
-    "asOf": "2026-12-31T06:19:23.126Z"
+    "asOf": "2026-12-31T06:34:23.574Z"
    }
   },
   {
@@ -22609,7 +22627,7 @@
     "mode": "retest",
     "status": "through",
     "lastClose": 61.2,
-    "asOf": "2026-12-31T06:19:05.907Z"
+    "asOf": "2026-12-31T06:34:06.501Z"
    }
   },
   {
@@ -22627,7 +22645,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 70.09,
-    "asOf": "2026-12-31T06:19:21.797Z"
+    "asOf": "2026-12-31T06:34:22.499Z"
    }
   },
   {
@@ -22645,7 +22663,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 70.09,
-    "asOf": "2026-12-31T06:19:19.234Z"
+    "asOf": "2026-12-31T06:34:19.634Z"
    }
   },
   {
@@ -22663,7 +22681,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 36.478,
-    "asOf": "2026-12-31T06:19:17.207Z"
+    "asOf": "2026-12-31T06:34:17.412Z"
    }
   },
   {
@@ -22681,7 +22699,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 6.7237,
-    "asOf": "2026-12-31T06:19:14.972Z"
+    "asOf": "2026-12-31T06:34:15.271Z"
    }
   },
   {
@@ -22699,7 +22717,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 114.04,
-    "asOf": "2026-12-31T06:19:14.529Z"
+    "asOf": "2026-12-31T06:34:14.455Z"
    }
   },
   {
@@ -22717,7 +22735,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 0.129,
-    "asOf": "2026-12-31T06:19:12.733Z"
+    "asOf": "2026-12-31T06:34:12.976Z"
    }
   },
   {
@@ -22735,7 +22753,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 0.7698,
-    "asOf": "2026-12-31T06:19:10.969Z"
+    "asOf": "2026-12-31T06:34:11.216Z"
    }
   },
   {
@@ -22753,7 +22771,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 0.00367,
-    "asOf": "2026-12-31T06:19:09.436Z"
+    "asOf": "2026-12-31T06:34:09.703Z"
    }
   },
   {
@@ -22771,7 +22789,7 @@
     "mode": "retest",
     "status": "not",
     "lastClose": 61.33,
-    "asOf": "2026-12-31T06:19:08.071Z"
+    "asOf": "2026-12-31T06:34:08.650Z"
    }
   }
  ],
@@ -22949,28 +22967,28 @@
   "prices": [
    {
     "symbol": "BTC",
-    "price": 51229.87,
-    "change24hPct": 5.06
+    "price": 51274.36,
+    "change24hPct": 5.42
    },
    {
     "symbol": "ETH",
-    "price": 1649.76,
-    "change24hPct": 4.41
+    "price": 1651.38,
+    "change24hPct": 4.88
    },
    {
     "symbol": "BNB",
-    "price": 475.8,
-    "change24hPct": 3.39
+    "price": 476.4,
+    "change24hPct": 3.72
    },
    {
     "symbol": "XRP",
-    "price": 0.7682,
-    "change24hPct": 1.41
+    "price": 0.769,
+    "change24hPct": 1.87
    },
    {
     "symbol": "SOL",
-    "price": 61.32,
-    "change24hPct": 1.74
+    "price": 61.41,
+    "change24hPct": 2.11
    }
   ],
   "fearGreed": {
@@ -23095,31 +23113,31 @@
   "longShort": [
    {
     "asset": "BTC",
-    "ratio": 1.274,
+    "ratio": 1.271,
     "longPct": 56,
     "bias": "BALANCED"
    },
    {
     "asset": "ETH",
-    "ratio": 1.11,
-    "longPct": 52.6,
+    "ratio": 1.106,
+    "longPct": 52.5,
     "bias": "BALANCED"
    },
    {
     "asset": "SOL",
-    "ratio": 3.141,
+    "ratio": 3.139,
     "longPct": 75.8,
     "bias": "BALANCED"
    },
    {
     "asset": "BNB",
-    "ratio": 2.38,
+    "ratio": 2.376,
     "longPct": 70.4,
     "bias": "BALANCED"
    },
    {
     "asset": "XRP",
-    "ratio": 2.31,
+    "ratio": 2.312,
     "longPct": 69.8,
     "bias": "BALANCED"
    }
@@ -23195,7 +23213,7 @@
      "changePct": -13.5
     }
    ],
-   "ageMin": 152
+   "ageMin": 157
   },
   "chainRotation": {
    "chains": [
@@ -23334,7 +23352,7 @@
      1
     ]
    ],
-   "ageMin": 257,
+   "ageMin": 262,
    "d7Basis": "week"
   }
  },
@@ -24935,7 +24953,7 @@
   }
  },
  "intel": {
-  "ageH": 3.1,
+  "ageH": 3.2,
   "narratives": [
    "- AI Infrastructure Espionage & Cyber Security: Massive scrutiny following Google's Gemini 4 model code theft, Anthropic desktop tracking spyware controversies, and France's national warning of AI-powered cyberattacks of unprecedented scale (X).",
    "- Crypto Network Vulnerabilities & Quantum Upgrades: Intense protocol security focus after the $87.5M Coinbase Solana deposit breach, Binance's ongoing review post-$6.34B exploit, and Bittensor's $36M drain from a post-quantum key migration flaw (both).",
@@ -32751,7 +32769,7 @@
   "model": "Claude Haiku 5.5"
  },
  "extendedCalls": {
-  "at": "2026-12-31T06:32:03.471Z",
+  "at": "2026-12-31T06:37:04.741Z",
   "horizonH": 12,
   "minRead": 20,
   "same": {
@@ -39215,7 +39233,7 @@
  "trend": {
   "v": 1,
   "asOf": "2026-12-31T06:27:00.037Z",
-  "ageMin": 5,
+  "ageMin": 10,
   "missing": null,
   "rows": [
    {
@@ -39433,7 +39451,7 @@
     "from": "2026-12-27T17:05:00.000Z",
     "to": "2027-01-03T17:05:00.000Z",
     "complete": false,
-    "asOf": "2026-12-31T06:32:03.496Z",
+    "asOf": "2026-12-31T06:37:04.885Z",
     "btc": {
      "from": 49914,
      "to": 51307,
